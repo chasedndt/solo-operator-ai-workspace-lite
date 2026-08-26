@@ -1,0 +1,5 @@
+interface:
+  display_name: "Orient Project"
+  short_description: "Map a project before agent work"
+  brand_color: "#FF6B35"
+  default_prompt: "Use $orient-project to inspect this repository and write a bounded project map before making changes."

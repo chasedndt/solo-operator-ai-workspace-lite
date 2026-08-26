@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "workspace_name": "Example Launch Page",
+  "preset": "software",
+  "default_profile": "quick-bounded",
+  "profiles": {
+    "quick-bounded": {
+      "best_for": ["small fixes", "bounded writing", "single-file changes"],
+      "effort": "low_or_medium",
+      "checkpoint": "completion",
+      "requires": ["acceptance_check", "diff_review"]
+    },
+    "deep-build": {
+      "best_for": ["architecture", "multi-file implementation", "long-running development"],
+      "effort": "high",
+      "checkpoint": "each_milestone_or_90_minutes",
+      "requires": ["project_map", "current_state_note", "tests", "closeout_receipt"]
+    },
+    "visual-refinement": {
+      "best_for": ["front-end design", "visual alternatives", "responsive polish"],
+      "effort": "medium_or_high",
+      "checkpoint": "each_accepted_direction",
+      "requires": ["before_view", "after_view", "viewport_checks", "visual_qa_receipt"]
+    },
+    "computer-use": {
+      "best_for": ["desktop-only flow", "browser operation", "GUI reproduction"],
+      "effort": "task_dependent",
+      "checkpoint": "each_sensitive_transition",
+      "requires": ["foreground_session", "scoped_app_access", "observable_evidence", "operator_presence_for_sensitive_steps"]
+    },
+    "supervised-runtime": {
+      "best_for": ["scheduled tasks", "continuous monitoring", "server-side jobs"],
+      "effort": "policy_defined",
+      "checkpoint": "each_run",
+      "requires": ["separate_runtime", "bounded_authority", "run_receipt", "failure_escalation"]
+    },
+    "release-proof": {
+      "best_for": ["packaging", "installer QA", "release preparation"],
+      "effort": "high",
+      "checkpoint": "before_external_action",
+      "requires": ["build_receipt", "install_or_smoke_proof", "release_manifest", "operator_approval"]
+    }
+  },
+  "external_effects_default": "approval_required",
+  "completion_rule": "Report implemented, tested, released and live as separate states."
+}

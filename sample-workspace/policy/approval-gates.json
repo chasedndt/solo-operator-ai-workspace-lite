@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "default": "approval_required_for_external_effects",
+  "approval_required": [
+    "send_message_or_email",
+    "publish_or_deploy",
+    "create_or_change_account",
+    "use_credentials_or_payment_method",
+    "purchase_or_incur_spend",
+    "change_dns_permissions_or_security",
+    "delete_or_overwrite_material_data",
+    "push_merge_or_release"
+  ],
+  "safe_without_additional_approval": [
+    "read_scoped_project_files",
+    "write_inside_allowed_paths",
+    "run_local_tests",
+    "create_local_reversible_artifacts",
+    "produce_dry_run_or_preview"
+  ]
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Release Proof"
+  short_description: "Prepare a bounded release proof pack"
+  brand_color: "#FF6B35"
+  default_prompt: "Use $prepare-release-proof to assemble release evidence without publishing or deploying."
